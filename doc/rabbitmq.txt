@@ -1,0 +1,7 @@
+RabbitMQ 使用标准（可方便扩展如，保存消息到数据库）
+
+1 禁用默认交换机：所有操作不得使用默认交换机（amq.default 或空交换机名）。
+2 创建自定义主题交换机：在 RabbitMQ 中新建一个类型为 topic、持久化的交换机（如 journal.topic.exchange）。
+3 创建“保存日记”队列：新建持久化队列（如 journal.save.queue）。
+4 绑定队列到交换机：将该队列以 routing key（如 journal.save）绑定到步骤 2 创建的交换机。
+5 消息发送（代码）：应用发送消息时，必须显式指定交换机名称。

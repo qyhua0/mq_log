@@ -1,0 +1,17 @@
+
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+.idea
+target
+logs
+*.iml
+tmp
+.lingma
+
